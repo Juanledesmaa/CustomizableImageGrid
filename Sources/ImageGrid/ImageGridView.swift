@@ -41,6 +41,7 @@ public struct ImageGridView<Item: Identifiable, Label: View, Placeholder: View, 
 				label(item)
 			}
 		}
+		.contentShape(Rectangle())
 
 		if let onTap {
 			Button { onTap(item) } label: { tile }
